@@ -131,6 +131,6 @@ Follow our research and connect with us:
 ---
 
 <p align="center">
-  <img src="assets/openlumeo-mark.svg" alt="OpenLumeo mark" width="48" />
+  <img src="profile/assets/openlumeo-mark.svg" alt="OpenLumeo mark" width="48" />
 </p>
 <p align="center"><strong>OpenLumeo</strong><br />Intelligence, measured.<br /><sub>Learn. Reason. Verify.</sub></p>
