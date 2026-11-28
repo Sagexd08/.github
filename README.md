@@ -1,7 +1,7 @@
 <!-- OpenLumeo | GitHub organization profile -->
 <p align="center">
   <a href="https://www.openlumeo.com/">
-    <img src="assets/openlumeo-header.svg" alt="OpenLumeo — Intelligence, measured. AI models judged by arithmetic." width="100%" />
+    <img src="profile/assets/openlumeo-header.svg" alt="OpenLumeo — Intelligence, measured. AI models judged by arithmetic." width="100%" />
   </a>
 </p>
 
